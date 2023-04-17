@@ -260,7 +260,7 @@ val KEY_KANA: int
 val KEY_F19: int
 val KEY_CONVERT: int
 val KEY_NOCONVERT: int
-val KEY_YEN = 0x7D: int
+val KEY_YEN: int
 val KEY_NUMPADEQUALS: int
 val KEY_CIRCUMFLEX: int
 val KEY_AT: int
@@ -613,7 +613,7 @@ val KEY_KANA: int
 val KEY_F19: int
 val KEY_CONVERT: int
 val KEY_NOCONVERT: int
-val KEY_YEN = 0x7D: int
+val KEY_YEN: int
 val KEY_NUMPADEQUALS: int
 val KEY_CIRCUMFLEX: int
 val KEY_AT: int
